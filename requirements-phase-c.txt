@@ -1,0 +1,14 @@
+# Phase C — YOLOv8 object detection
+#
+# Requires Python 3.8+. If `pip install ultralytics` says "No matching distribution found",
+# your interpreter is too old (e.g. 3.6) — use `python3 -V` and recreate the venv with 3.10+.
+#
+# Install in a venv on your GPU node:
+#   python3 -m venv .venv && source .venv/bin/activate
+#   python3 -m pip install -U pip setuptools wheel
+#   pip install -r requirements-phase-c.txt
+
+numpy>=1.23.0
+torch>=2.0.0,<2.5.0
+torchvision>=0.15.0
+ultralytics>=8.1.0

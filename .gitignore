@@ -1,0 +1,74 @@
+# --- Dataset & large local assets ---
+/data/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Testing / coverage ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Project outputs (reports, caches, trained runs) ---
+/outputs/
+/runs/
+
+# --- Model weights & exports (large binaries) ---
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mlmodel
+
+# --- Logs & temp ---
+*.log
+/tmp/
+.cache/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Editors / IDEs ---
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Optional local secrets (API keys, etc.) ---
+.env
+.env.*
+!.env.example

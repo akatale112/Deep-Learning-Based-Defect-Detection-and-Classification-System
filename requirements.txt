@@ -1,0 +1,17 @@
+# Phase A (data inventory & visualization)
+# data.yaml is parsed with stdlib only (no PyYAML required)
+Pillow>=8.0
+
+# Phase B (classical baseline: scikit-image Canny + morphology)
+numpy>=1.19
+scipy>=1.5
+scikit-image>=0.17
+
+# Progress bars (Phase A / Phase B)
+tqdm>=4.60
+
+# Phase B proposal visualization (phase_b_visualize_proposals.py)
+matplotlib>=3.3
+
+# Phase C (YOLO detection): separate file — needs Python 3.8+ and GPU-friendly torch wheels
+#   pip install -r requirements-phase-c.txt
